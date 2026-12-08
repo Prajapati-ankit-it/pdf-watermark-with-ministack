@@ -17,7 +17,7 @@
     "@aws-sdk/util-stream-node": "^3.370.0",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "multer": "^2.1.1",
+    "multer": "^2.5.0",
     "pdf-lib": "^1.17.1",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.1",
